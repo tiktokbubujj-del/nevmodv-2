@@ -1,0 +1,6 @@
+{
+  "vertex": "bjmods:core/saturation",
+  "fragment": "bjmods:core/saturation",
+  "samplers": [ { "name": "Sampler0" } ],
+  "uniforms": [ { "name": "Saturation", "type": "float", "count": 1, "values": [ 1.0 ] } ]
+}
